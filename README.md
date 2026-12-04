@@ -12,7 +12,7 @@ API documentation: https://restful-booker.herokuapp.com/apidoc/index.html
 - [zod](https://zod.dev/) for response schema validation (types are inferred from schemas)
 - [@faker-js/faker](https://fakerjs.dev/) for random test data
 - ESLint (`typescript-eslint`, `eslint-plugin-playwright`) and Prettier
-- GitHub Actions CI
+- GitHub Actions workflow (manual run only: Actions tab, "API tests", "Run workflow")
 
 ## Getting started
 
