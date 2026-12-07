@@ -99,7 +99,3 @@ starts failing as a signal to remove the `test.fail()` mark.
 | BUG-009 | `PUT /booking/{id}`    | 404 for non-existent booking    | 405 Method Not Allowed                     |
 | BUG-010 | `DELETE /booking/{id}` | 204 No Content (or 200)         | 201 Created                                |
 | BUG-011 | `DELETE /booking/{id}` | 404 for already deleted         | 405 Method Not Allowed                     |
-
-## Notes
-
-Restful Booker is a free shared sandbox. Please do not use it for load testing.
